@@ -23,7 +23,7 @@ Top 7 Finalist, **Philippine Startup Challenge S10** · Cebu, Philippines
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[FeatherIQ](https://github.com/ZyrilR/FeatherIQ)** | AI badminton match & rally analyzer with court calibration, annotated HUD video replay, shot-quality metrics, and Gemini coaching feedback. | `Next.js` `Python` `OpenCV` `PyTorch` |
-| **[Iridescence](https://github.com/YenryJems/Iridescence)** | Multilingual precision-agriculture AI copilot turning live sensor & crop-yield data spaces into plain-language guidance and interactive field maps. | `React` `FastAPI` `Leaflet` `Gemini` |
+| **[Iridescence](https://github.com/YenryJems/Iridescence)** | DS2 hackathon project — multilingual precision-agriculture AI copilot turning live sensor & crop-yield data spaces into plain-language guidance and interactive field maps. | `React` `FastAPI` `Leaflet` `Gemini` |
 | **[PinPoint](https://github.com/Kaylooww/PinPoint)** | ALMA Future Forge hackathon project — answers plain-language questions across PDFs, scans, photos, and spreadsheets with cropped source citations. | `React` `FastAPI` `Python` `MinerU` |
 | **[Rot](https://github.com/ZyrilR/Rot)** | Turn-based creature-catching desktop RPG built from scratch with a custom game loop, layered tile maps, combat, quests, and save system. | `Java 21` `Swing` `AWT` |
 
