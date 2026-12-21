@@ -69,9 +69,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,python,java,kotlin,js,nextjs,django,tailwind,pytorch,opencv,postgres,supabase,cloudflare,vercel,git&perline=8&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,python,java,kotlin,js,nextjs,django,tailwind,pytorch,opencv,postgres,supabase,cloudflare,vercel,git&perline=8&theme=light" />
-  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=ts,python,java,kotlin,js,nextjs,django,tailwind,pytorch,opencv,postgres,supabase,cloudflare,vercel,git&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Cjava%2Ckotlin%2Cjs%2Cnextjs%2Cdjango%2Ctailwind%2Cpytorch%2Copencv%2Cpostgres%2Csupabase%2Ccloudflare%2Cvercel%2Cgit&perline=8&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Cjava%2Ckotlin%2Cjs%2Cnextjs%2Cdjango%2Ctailwind%2Cpytorch%2Copencv%2Cpostgres%2Csupabase%2Ccloudflare%2Cvercel%2Cgit&perline=8&theme=light" />
+  <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=ts%2Cpython%2Cjava%2Ckotlin%2Cjs%2Cnextjs%2Cdjango%2Ctailwind%2Cpytorch%2Copencv%2Cpostgres%2Csupabase%2Ccloudflare%2Cvercel%2Cgit&perline=8&theme=dark" />
 </picture>
 
 </div>
@@ -85,13 +85,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=F1F5F9&title_color=2563EB&icon_color=2563EB&text_color=1E293B&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" alt="ZyrilR's GitHub Stats" />
+  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github" alt="ZyrilR's GitHub Stats" />
 </picture>
 &nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=F1F5F9&title_color=2563EB&text_color=1E293B" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1" alt="ZyrilR's Top Languages" />
+  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1" alt="ZyrilR's Top Languages" />
 </picture>
 
 </div>
