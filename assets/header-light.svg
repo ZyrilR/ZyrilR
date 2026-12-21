@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="86" viewBox="0 0 800 86" fill="none">
+  <defs>
+    <linearGradient id="nameGrad" x1="160" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1f2328"/>
+      <stop offset="65%" stop-color="#24292f"/>
+      <stop offset="100%" stop-color="#0969da"/>
+    </linearGradient>
+    <linearGradient id="lineLeft" x1="220" y1="0" x2="375" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="lineRight" x1="425" y1="0" x2="580" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0969da" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <text x="400" y="48" text-anchor="middle" fill="url(#nameGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Zyril Ryle Restauro</text>
+
+  <line x1="220" y1="68" x2="378" y2="68" stroke="url(#lineLeft)" stroke-width="1.5"/>
+  <rect x="388" y="65.5" width="24" height="5" rx="2.5" fill="#0969da"/>
+  <line x1="422" y1="68" x2="580" y2="68" stroke="url(#lineRight)" stroke-width="1.5"/>
+</svg>
