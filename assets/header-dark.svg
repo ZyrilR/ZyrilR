@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="86" viewBox="0 0 800 86" fill="none">
   <defs>
-    <linearGradient id="nameGrad" x1="160" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="nameGrad" x1="-400" y1="0" x2="400" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f0f6fc"/>
+      <stop offset="35%" stop-color="#c9d1d9"/>
+      <stop offset="50%" stop-color="#58a6ff"/>
       <stop offset="65%" stop-color="#c9d1d9"/>
-      <stop offset="100%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#f0f6fc"/>
+      <animate attributeName="x1" values="-400;800;-400" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="400;1600;400" dur="8s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="accentLine" x1="0" y1="0" x2="800" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.25"/>
