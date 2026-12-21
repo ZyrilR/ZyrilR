@@ -1,11 +1,14 @@
 <div align="center">
 
-# Zyril Restauro
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Zyril Ryle Restauro" src="./assets/header-dark.svg" width="560" />
+</picture>
 
 **BSIT Student · Software Engineering & Applied AI**
 
-Building practical web applications, desktop software, and AI-powered tools.  
-Top 7 Finalist, **Philippine Startup Challenge S10** · Cebu, Philippines
+I'm a BSIT student from Cebu who enjoys building practical software across web, desktop, and AI — turning ideas into working tools while learning along the way.
 
 <br />
 
