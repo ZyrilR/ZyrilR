@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-  <img alt="Zyril Ryle Restauro" src="./assets/header-dark.svg" width="560" />
+  <img alt="Zyril Ryle Restauro" src="./assets/header-dark.svg" width="100%" />
 </picture>
 
 **BSIT Student · Software Engineering & Applied AI**
