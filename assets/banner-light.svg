@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#94A3B8" opacity="0.4"/>
+    </pattern>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#2563EB" stop-opacity="0.85"/>
+      <stop offset="75%" stop-color="#0EA5E9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="900" height="220" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="900" height="220" fill="url(#bg)"/>
+    <rect x="460" width="440" height="220" fill="url(#dots)"/>
+    <rect width="900" height="220" fill="url(#glow)"/>
+    <rect x="0" y="0" width="900" height="2.5" fill="url(#accentLine)"/>
+
+    <!-- Left Content -->
+    <text x="44" y="54" fill="#2563EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.2">// CEBU, PHILIPPINES  ·  BSIT</text>
+    <text x="44" y="102" fill="#0F172A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.8">Zyril Restauro</text>
+    <text x="44" y="133" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400">Building practical software, full-stack web apps &amp; AI-powered tools.</text>
+
+    <!-- Status Pill 1 -->
+    <rect x="44" y="156" width="166" height="30" rx="15" fill="#EFF6FF" stroke="#2563EB" stroke-opacity="0.4" stroke-width="1"/>
+    <circle cx="62" cy="171" r="4" fill="#10B981"/>
+    <text x="74" y="175.5" fill="#1E293B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Open to Internships</text>
+
+    <!-- Status Pill 2 -->
+    <rect x="220" y="156" width="222" height="30" rx="15" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="236" y="175.5" fill="#1D4ED8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Top 7 · PH Startup Challenge S10</text>
+
+    <!-- Right IDE Card Motif -->
+    <g transform="translate(566, 36)">
+      <rect width="290" height="148" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#CBD5E1" stroke-width="1.2"/>
+      <line x1="0" y1="28" x2="290" y2="28" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#CBD5E1"/>
+      <circle cx="30" cy="14" r="4" fill="#CBD5E1"/>
+      <circle cx="44" cy="14" r="4" fill="#CBD5E1"/>
+      <text x="60" y="18" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">profile.ts</text>
+
+      <text x="16" y="54" fill="#2563EB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">const <tspan fill="#0F172A">dev</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#475569">{</tspan></text>
+      <text x="30" y="76" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">track<tspan fill="#94A3B8">:</tspan> <tspan fill="#0369A1">"Software Engineering"</tspan><tspan fill="#94A3B8">,</tspan></text>
+      <text x="30" y="98" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">stack<tspan fill="#94A3B8">:</tspan> <tspan fill="#0369A1">["TS", "Python", "Java"]</tspan><tspan fill="#94A3B8">,</tspan></text>
+      <text x="30" y="120" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">shipping<tspan fill="#94A3B8">:</tspan> <tspan fill="#059669">true</tspan></text>
+      <text x="16" y="138" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">}<tspan fill="#94A3B8">;</tspan></text>
+    </g>
+  </g>
+
+  <rect x="0.6" y="0.6" width="898.8" height="218.8" rx="13.4" stroke="#CBD5E1" stroke-width="1.2"/>
+</svg>
