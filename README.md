@@ -8,7 +8,7 @@
 
 **BSIT Student · Software Engineering & Applied AI**
 
-I'm a BSIT student from Cebu who enjoys building practical software across web, desktop, and AI — turning ideas into working tools while learning along the way.
+*I'm a BSIT student from Cebu who enjoys building practical software across web, desktop, and AI — turning ideas into working tools while learning along the way.*
 
 <br />
 
