@@ -23,6 +23,7 @@ Top 7 Finalist, **Philippine Startup Challenge S10** · Cebu, Philippines
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[FeatherIQ](https://github.com/ZyrilR/FeatherIQ)** | AI badminton match & rally analyzer with court calibration, annotated HUD video replay, shot-quality metrics, and Gemini coaching feedback. | `Next.js` `Python` `OpenCV` `PyTorch` |
+| **[Iridescence](https://github.com/YenryJems/Iridescence)** | Multilingual precision-agriculture AI copilot turning live sensor & crop-yield data spaces into plain-language guidance and interactive field maps. | `React` `FastAPI` `Leaflet` `Gemini` |
 | **[PinPoint](https://github.com/Kaylooww/PinPoint)** | ALMA Future Forge hackathon project — answers plain-language questions across PDFs, scans, photos, and spreadsheets with cropped source citations. | `React` `FastAPI` `Python` `MinerU` |
 | **[Rot](https://github.com/ZyrilR/Rot)** | Turn-based creature-catching desktop RPG built from scratch with a custom game loop, layered tile maps, combat, quests, and save system. | `Java 21` `Swing` `AWT` |
 
@@ -32,28 +33,12 @@ Top 7 Finalist, **Philippine Startup Challenge S10** · Cebu, Philippines
 
 ### Tech Stack
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=58a6ff" alt="TypeScript" height="24" />
-<img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff" alt="Python" height="24" />
-<img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=58a6ff" alt="Java" height="24" />
-<img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=58a6ff" alt="Kotlin" height="24" />
-<img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=58a6ff" alt="JavaScript" height="24" />
-<img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=c9d1d9" alt="Next.js" height="24" />
-<img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=c9d1d9" alt="React" height="24" />
-<img src="https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=c9d1d9" alt="Django" height="24" />
-<img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=c9d1d9" alt="FastAPI" height="24" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=c9d1d9" alt="Tailwind CSS" height="24" />
-<img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=58a6ff" alt="PyTorch" height="24" />
-<img src="https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=58a6ff" alt="OpenCV" height="24" />
-<img src="https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=58a6ff" alt="Gemini API" height="24" />
-<img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9" alt="PostgreSQL" height="24" />
-<img src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=c9d1d9" alt="Supabase" height="24" />
-<img src="https://img.shields.io/badge/Cloudflare_R2-161b22?style=flat-square&logo=cloudflare&logoColor=c9d1d9" alt="Cloudflare R2" height="24" />
-<img src="https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" alt="Vercel" height="24" />
-<img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" alt="Git" height="24" />
-
-</div>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=58a6ff" alt="TypeScript" height="22" /> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=58a6ff" alt="Python" height="22" /> <img src="https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=58a6ff" alt="Java" height="22" /> <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=58a6ff" alt="Kotlin" height="22" /> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=58a6ff" alt="JavaScript" height="22" /> |
+| **Web & Backend** | <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=c9d1d9" alt="Next.js" height="22" /> <img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=c9d1d9" alt="React" height="22" /> <img src="https://img.shields.io/badge/Django-161b22?style=flat-square&logo=django&logoColor=c9d1d9" alt="Django" height="22" /> <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=c9d1d9" alt="FastAPI" height="22" /> <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=c9d1d9" alt="Tailwind CSS" height="22" /> |
+| **AI & Vision** | <img src="https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=58a6ff" alt="PyTorch" height="22" /> <img src="https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=58a6ff" alt="OpenCV" height="22" /> <img src="https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=58a6ff" alt="Gemini API" height="22" /> |
+| **Data & Tools** | <img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9" alt="PostgreSQL" height="22" /> <img src="https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=c9d1d9" alt="Supabase" height="22" /> <img src="https://img.shields.io/badge/Cloudflare_R2-161b22?style=flat-square&logo=cloudflare&logoColor=c9d1d9" alt="Cloudflare R2" height="22" /> <img src="https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=c9d1d9" alt="Vercel" height="22" /> <img src="https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9" alt="Git" height="22" /> |
 
 ---
 
