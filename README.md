@@ -51,15 +51,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=f6f8fa&title_color=0969da&icon_color=0969da&text_color=24292f&rank_icon=github" />
-  <img width="54%" src="https://github-readme-stats.vercel.app/api?username=ZyrilR&show_icons=true&hide_border=true&bg_color=161b22&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" alt="ZyrilR's GitHub Stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+  <img width="54%" src="./assets/stats-dark.svg" alt="ZyrilR's GitHub Stats" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=f6f8fa&title_color=0969da&text_color=24292f" />
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZyrilR&layout=compact&hide_border=true&bg_color=161b22&title_color=58a6ff&text_color=c9d1d9" alt="ZyrilR's Top Languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+  <img width="42%" src="./assets/langs-dark.svg" alt="ZyrilR's Top Languages" />
 </picture>
 
 </div>
